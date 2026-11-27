@@ -3,7 +3,7 @@
 ## 🚀 About Me
 
 🎓 AI & Machine Learning Student
-- 💻 Skilled in C++ and Python
+- 💻 Skilled in Java and Python
 - 📚 Currently learning DSA, ML & Open Source
 - 🎯 Goal: Become industry-ready for top tech companies
 - ⚡ Interested in AI, Development and Problem Solving
