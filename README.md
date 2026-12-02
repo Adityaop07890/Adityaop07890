@@ -11,7 +11,7 @@
 ---
 
 ## 🛠 Tech Stack
-- Languages: Python, C++
+- Languages: Python, Java 
 - Core Subjects: DSA, DBMS, OOPs
 - AI/ML: NumPy, Pandas, Scikit-learn (Learning)
 - Tools: Git, GitHub, VS Code
